@@ -4,7 +4,6 @@ import random
 #  the screen
 screen = turtle.Screen()
 screen.bgcolor("black")
-screen.title("Purple Lightsaber")
 screen.tracer(2)  # speed up the drawing by reducing screen updates
 # turtle
 pen = turtle.Turtle()
@@ -105,7 +104,7 @@ blade_layers = [
     ["#F894E0", 20], 
     ["#EB64C9", 14]     
 ]
-#wierd wierdos to make layer sizes bc making things glow is
+#wierd wierdos to make layer sizes bc making things glow is hard
 for layer_index in range(len(blade_layers)):
     layer_color = blade_layers[layer_index][0]
     layer_size = blade_layers[layer_index][1]
